@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Jadwal Pelajaran</title>
+<style>
+  .dropdown > a {
+  color: #333;       
+  text-decoration: none; 
+}
+
+.dropdown > a:hover {
+  color: #736457; 
+}
+    .dropdown {
+      position: relative;
+      display: inline-block;
+    }
+
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: white;
+      min-width: 120px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      z-index: 1;
+      border-radius: 8px;
+    }
+
+    .dropdown-content a {
+      color: #555;
+      padding: 10px 15px;
+      text-decoration: none;
+      display: block;
+      font-weight: 500;
+    }
+
+    .dropdown-content a:hover {
+      background-color: #e0f7ff;
+      color: #070707;
+    }
+
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f8f9fa;
+      color: #333;
+    }
+
+    /* Navbar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 60px;
+      background: white;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .navbar .logo {
+      font-size: 22px;
+      font-weight: bold;
+      color: #000000;
+    }
+
+    .navbar ul {
+      display: flex;
+      list-style: none;
+      gap: 25px;
+    }
+
+    .navbar ul li a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    .navbar ul li a:hover {
+      color: #736457;
+    }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  th, td {
+    border: 1px solid black;
+    padding: 8px;
+    text-align: center;
+  }
+  th {
+    background-color: #255c69;
+  }
+
+</style>
+</head>
+<body>
+  <!-- Navbar -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+  <nav class="navbar">
+    <div class="logo">Adien Ahmad - STUDENT SMKN 1 TANGERANG</div>
+    <ul>
+      <li><a href="web Adien.html">Beranda</a></li>
+      <li><a href="my web (1).html">About Me</a></li>
+      <li><a href="jadwal pelajaran.html">Jadwal Pelajaran</a></li>
+      <li><a href="musik corse adien.html">Fav Song</a></li>
+     <div class="dropdown">
+        <a href="#">Menghitung</a>
+        <div class="dropdown-content">
+          <a href="menhitung.html">Luas</a>
+          <a href="volume.html">Volume</a>
+        </div>
+    
+  </nav>
+
+<h2>Jadwal Pelajaran</h2>
+
+<table>
+  <tr>
+    <th>Jam</th>
+    <th>Senin</th>
+    <th>Selasa</th>
+    <th>Rabu</th>
+    <th>Kamis</th>
+  </tr>
+  <tr>
+    <td>07:00 - 07:40</td>
+    <td>Upacara</td>
+    <td>Konsentrasi Keahlian DKV 5</td>
+    <td>Konsentrasi Keahlian DKV 4 </td>
+    <td>Pelajaran pilihan DKV 12</td>
+
+  </tr>
+  <tr>
+    <td>07:40 - 08:20</td>
+    <td>Konsentrasi Keahlian DKV 3</td>
+    <td>Konsentrasi Keahlian DKV 5</td>
+    <td>Konsentrasi Keahlian DKV 4</td>
+    <td>Pelajaran pilihan DKV 12</td>
+
+  </tr>
+  <tr>
+    <td>08:20 - 09:00</td>
+    <td>Konsentrasi keahlian DKV 3</td>
+    <td>Konsentrasi keahlian DKV 5</td>
+    <td>Konsentrasi keahlian DKV 4</td>
+    <td>Pelajaran pilihan DKV 12</td>
+  </tr>
+  <tr>
+    <td>09:00 - 09:40</td>
+    <td>Konsentrasi keahlian DKV 3</td>
+    <td>Konsentrasi keahlian DKV 5</td>
+    <td>Projek Kreatif dan Kewirausahaan</td>
+    <td>Konsentrasi keahlian DKV 4</td>
+  </tr>
+   <tr>
+    <td>09:40 - 10:00</td>
+    <td>Istirahat</td>
+    <td>Istirahat</td>
+    <td>Istirahat</td>
+    <td>Istirahat</td>
+ 
+  </tr>
+   <tr>
+    <td>10:00 - 10:40</td>
+    <td>Konsentrasi keahlian DKV 3</td>
+    <td>Pendidikan Agama Islam</td>
+    <td>Projek Kreatif dan Kewirausahaan</td>
+    <td>Konsentrasi Keahlian DKV 4</td>
+  </tr>
+   <tr>
+    <td>10:40 - 11:20</td>
+    <td>Bahasa Korea</td>
+    <td>Pendidikan Agama Islam</td>
+    <td>Projek Kreatif dan Kewirausahaan</td>
+    <td>Konsentrasi Keahlian DKV 4</td>
+  </tr>
+  <tr>
+    <td>11:20 - 12:00</td>
+    <td>Bahasa Korea</td>
+    <td>Pendidikan Agama Islam</td>
+    <td>Projek Kreatif dan kewirausahaan</td>
+    <td>Konsentrasi Keahlian DKV 4</td>
+
+    <tr>
+    <td>12:00 - 12:45</td>
+    <td>Istirahat</td>
+    <td>Istirahat</td>
+    <td>Istirahat</td>
+    <td>Istirahat</td>
+  </tr>
+  <tr>
+    <td>12:45 - 13:25</td>
+    <td>Konsentrasi Keahlian DKV 5</td>
+    <td>Konsentrasi keahlian DKV 3</td>
+    <td>Projek Kreatif dan Kewirausahaan</td>
+    <td>Pendidikan Pancasila</td>
+  </tr>
+  <tr>
+    <td>13:25 - 14:05</td>
+    <td>Konsentrasi Keahlian DKV 5</td>
+    <td>Konsentrasi keahlian DKV 3</td>
+    <td>Matematika</td>
+    <td>Pendidikan Pancasila</td>
+  </tr>
+  <tr>
+    <td>14:05 - 14:45</td>
+   <td>Konsentrasi Keahlian DKV 5</td>
+    <td>Konsentrasi keahlian DKV 3</td>
+    <td>Matematika</td>
+    <td>Bahasa Inggris</td>
+  </tr>
+  <tr>
+    <td>14:45 - 15:25</td>
+    <td>Konsentrasi Keahlian DKV 5</td>
+    <td>Konsentrasi keahlian DKV 3</td>
+    <td>Matematika</td>
+    <td>Bahasa Inggris</td>
+  </tr>
+  </tr>
+</table>
+</body>
+<table>
+<body>
+<tr>
+<th>Jam</th>
+<th>jum'at</th>
+</tr>
+<tr>
+<td>07:00 - 07:40</td>
+<td>pengajian</td>
+</tr>
+<tr>
+<td>07:40 - 08:20</td>
+<td>Bahasa Inggris</td>
+</tr>
+<tr>
+<td>08:20 - 09:00</td>
+<td>Bahasa Indonesia</td>
+</tr>
+<tr>
+<td>09:00 - 09:40</td>
+<td>Bahasa Indonesia</td>
+</tr>
+<tr>
+<td>09:40 - 10:00</td>
+<td>Istirahat</td>
+</tr>
+<tr>
+<td>10:00 - 10:40</td>
+<td>Bahasa Inggris</td>
+</tr>
+<tr>
+<td>10:40 - 11:20</td>
+<td>Bahasa Inggris</td>
+</tr>
+<tr>
+<td>11:20 - 11:50</td>
+<td>Istirahat</td>
+</tr>
+<tr>
+<td>11:50 - 12:50</td>
+<td>Sholat jum,at</td>
+</tr>
+<tr>
+<td>12:50 - 14:00</td>
+<td>Jum,at bersih</td>
+</tr>
+<tr>
+<td>14:00 - 17:00</td>
+<td>Ekstra Kulikuler</td>
+</tr>
+</table>
+</body>
+</html>

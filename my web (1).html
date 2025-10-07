@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+    <style>dropdown > a {
+  color: #333;       
+  text-decoration: none; 
+}
+
+.dropdown > a:hover {
+  color: #736457; 
+}
+    .dropdown {
+      position: relative;
+      display: inline-block;
+    }
+
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: white;
+      min-width: 120px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      z-index: 1;
+      border-radius: 8px;
+    }
+
+    .dropdown-content a {
+      color: #555;
+      padding: 10px 15px;
+      text-decoration: none;
+      display: block;
+      font-weight: 500;
+    }
+
+    .dropdown-content a:hover {
+      background-color: #e0f7ff;
+      color: #070707;
+    }
+
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f8f9fa;
+      color: #333;
+    }
+
+    /* Navbar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 60px;
+      background: white;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .navbar .logo {
+      font-size: 22px;
+      font-weight: bold;
+      color: #000000;
+    }
+
+    .navbar ul {
+      display: flex;
+      list-style: none;
+      gap: 25px;
+    }
+
+    .navbar ul li a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    .navbar ul li a:hover {
+      color: #736457;
+    }
+</style>
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>About me</title>
+
+			<!-- Custom styles for this template go here -->
+				<link rel="stylesheet" href="css/about_styles.css">
+
+			<!--[if lt IE 9]>
+			<script src="dist/html5shiv.js"></script>
+			<![endif]-->			
+	</head>
+	<body>
+          <!-- Navbar -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+  <nav class="navbar">
+    <div class="logo">Adien Ahmad - STUDENT SMKN 1 TANGERANG</div>
+    <ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="my web (1).html">About Me</a></li>
+      <li><a href="jadwal pelajaran.html">Jadwal Pelajaran</a></li>
+      <li><a href="musik corse adien.html">Fav Song</a></li>
+     <div class="dropdown">
+        Menghitung
+        <div class="dropdown-content">
+          <a href="menhitung.html">Luas</a>
+          <a href="volume.html">Volume</a>
+        </div>
+    
+  </nav>
+
+		<div class="container">
+			<div class="header">
+				<h1>About Me</h1>
+			</div><!-- end header-->
+			<div class="image">
+			<img src="adin ahmad.jpg" width="400" height="350"> 
+			</div><!-- end image-->
+			<div class="intro column">
+				<h2>This Is Adien Ahmad</h2>
+				<p>
+					Hai, dengan adin disini.
+                    
+                    Aku seorang remaja berusia 18 tahun yang saat ini sedang duduk di kelas 3 SMK, aku menuntut ilmu di salah satu sekolah terkenal di kota ku yaitu SMKN 1 Tangerang.
+					hal yang aku takuti adalah berbicara di depan khalayak ramai, dan hal yang paling aku sukai adalah berbicara di depan khalayak ramai. Memang aneh namun itu kebenarannya. Terkadang hal yang kita takutkan
+                    akan menjadi menyenangkan jika kamu memahaminya, untuk mengembangkan kemampuan yang aku sukai itu, aku mengikuti beberapa kegiatan seperti bergabung menjadi bagian dari MPKOSIS tahun 2024/2025, dan mengikuti organisasi yang bertugas memberikan informasi kepada para warga nesta yaitu METIKASIS.
+                </p>
+			</div><!-- end intro-->
+            <h3>More About Me</h3>
+            <p>
+                Aku lahir dari kedua orang tua yang sangat hebat, ayahku adalah seorang it dan saat ini sedang menjalankan toko online yang berfokus pada penjualan Laptop saccond, tentu saja rating yang diraih sangat tinggi karna kualitas yang dijual sangat bagus. dan ibuku adalah seseorang yang sangat hebat ia melakukan banyak pekerjaan sehingga aku bingung jika ditanya apa pekerjaan ibuku, namun ada salah satu pekerjaan yang membuatku tertarik yaitu pada saat ibuku berbicara di depan khalayak ramai.
+              aku juga mempunyai seorang kakak perempuan yang sangat hebat, dia adalah orang yang sangat hebat sperti kedua orang tuaku, memiliki kepintaran yang sangat aku kagumi, tidak hanya itu dia juga memiliki pemikiran yang sangat dewasa. dan mereka bertiga adalah alasan aku ingin berhasil dengan semua hal yang aku ikuti.  
+            </p>
+            <p>
+                Aku memiliki sikap yang pemalu dan sangat takut dengan sesuatu terutama kegagalan, sehingga membuatku selalu memikirkan sesuatu dengan rinci agar tidak ada yang salah, walaupun tetap saja gagal. 
+            </p>
+        </div><!-- end main-text-->
+    </div><!--end container-->
+</body>
+</html>
+                
+<div class="skills column">
+    <h3>Activities that i participate in</h3>
+    <ul id="skill-list">
+        <li>Menjadi penyiar radio</li>
+        <li>Menjadi mc di event nesta Agustus</li>
+        <li>Menjadi ketua pelaksana di event sumpah pemuda</li>						
+        <li>Menjadi reporter</li>
+    </ul><!--end skill-list-->
+</div><!-- end skills-->
+<div class="main-text">
+    
+    <div class="skills column">
+        <h3>Funfact</h3>
+        <p>
+           Aku memiliki ketertarikan dengan alam semesta terutama dengan bintang-bintang. mereka memiliki fakta-fakta dan keindahan yang luarbiasa, semakin kita mencari tahu semakin menarik apa yang kita temukan. ada salah satu yang menurutku sangat luarbiasa dengan bintang, yaitu Bintang yang Mati Masih Bisa Bersinar. Saat sebuah bintang mati, cahaya terakhirnya bisa tetap terlihat di langit selama ribuan tahun! Ini karena cahaya butuh waktu untuk menempuh jarak luar biasa jauh ke Bumi.
+           Jadi, apa yang kita lihat di langit malam sebenarnya adalah "masa lalu" — bisa jadi bintang itu sudah tidak ada lagi sejak lama, tapi cahayanya baru sampai ke mata kita sekarang.
+           Fenomena ini terjadi karena kecepatan cahaya walaupun sangat cepat (300.000 km/detik), masih butuh waktu lama untuk menempuh jarak antar bintang yang bisa mencapai jutaan tahun cahaya.
+           Jika sebuah bintang berada 1.000 tahun cahaya dari Bumi, maka cahaya yang kita lihat hari ini berasal dari peristiwa yang terjadi 1.000 tahun yang lalu!
+           Langit malam adalah seperti mesin waktu yang menunjukkan bintang-bintang dari masa lalu.
+
+        </p>
+    </div><!-- end intro-->      
+    <div class="image">
+        <img src="Langit Malam Yang Menakjubkan Jauh Dari Lampu Bandar Bintang Astrologi Mudah Foto latar belakang Dan Gambar Untuk Muat Turun Percuma - Pngtree.jpeg" width="200" height="150"> 
+			<img src="langit malam.jpeg" width="200" height="150"> 
+                <img src="21_48.jpeg" width="200" height="150"> 
+                    <img src="5ed36b00-a254-4f07-a431-7efa34ffc8e6.jpeg" width="200" height="150"> 
+                    </div><!-- end image-->
+
+                    <div class="skills column">
+                        <h3>The End</h3>
+                        <ul id="skill-list">
+                           Ini adalah bagian akhir dari "about me". Jangan lupa untuk menjadi seperti bintang, walaupun sudah mati namun masih tetap meninggalkan keindahannya dan maanfaat bagi lingkungannya. dan jangan takut untuk melangkah karna lebih baik gagal karna mencoba dibanding menyesal karna tidak mencoba.
+                        </ul><!--end skill-list-->
+                    </div><!-- end skills-->
